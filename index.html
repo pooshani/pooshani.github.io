@@ -1,0 +1,792 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohammadreza Pooshani — Researcher in AI for Systems, Reinforcement Learning, Cloud and Serverless Computing.">
+  <meta name="author" content="Mohammadreza Pooshani">
+  <title>Mohammadreza Pooshani | Academic Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8f6;
+      --text: #202522;
+      --muted: #68716b;
+      --line: #e7eae6;
+      --accent: #527b65;
+      --accent-light: #edf4ef;
+      --max-width: 1080px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover { color: var(--accent); }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 48px));
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: -.5px;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .hero {
+      padding: 105px 0 90px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 66px);
+      line-height: 1.12;
+      letter-spacing: -2.8px;
+      margin: 18px 0 18px;
+      font-weight: 650;
+    }
+
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: 19px;
+      max-width: 680px;
+      margin: 0 0 25px;
+    }
+
+    .hero-description {
+      max-width: 720px;
+      color: #4e5851;
+      font-size: 15px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 19px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--line);
+      transition: .2s ease;
+    }
+
+    .button.primary {
+      color: white;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .button.primary:hover {
+      background: #3e654f;
+      color: white;
+    }
+
+    .button.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-heading {
+      margin-bottom: 34px;
+    }
+
+    .section-heading h2 {
+      font-size: 27px;
+      letter-spacing: -.8px;
+      margin: 0 0 7px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 65px;
+    }
+
+    .about-text p {
+      color: #4e5851;
+      font-size: 15px;
+      margin-top: 0;
+    }
+
+    .info-panel {
+      background: var(--surface);
+      padding: 25px;
+      border-radius: 7px;
+      align-self: start;
+    }
+
+    .info-panel h3 {
+      font-size: 14px;
+      margin: 0 0 15px;
+    }
+
+    .info-panel ul {
+      padding-left: 18px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .info-panel li { margin: 8px 0; }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .research-card {
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 23px;
+      background: white;
+    }
+
+    .research-card .number {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .research-card h3 {
+      font-size: 16px;
+      line-height: 1.4;
+      margin: 13px 0 9px;
+    }
+
+    .research-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .highlight {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 23px 26px;
+      margin-top: 30px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .highlight strong {
+      display: block;
+      font-size: 26px;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .highlight span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .publication {
+      padding: 23px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .publication:first-child { padding-top: 0; }
+    .publication:last-child { border-bottom: 0; }
+
+    .publication-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .publication h3 {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 7px;
+    }
+
+    .publication .authors,
+    .publication .venue {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 3px 0;
+    }
+
+    .status {
+      flex-shrink: 0;
+      padding: 4px 9px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 3px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .publication a.paper-link {
+      display: inline-block;
+      margin-top: 9px;
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .timeline {
+      border-left: 1px solid #dce3dd;
+      margin-left: 7px;
+      padding-left: 25px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 0 0 29px;
+    }
+
+    .timeline-item:last-child { padding-bottom: 0; }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -31px;
+      top: 8px;
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border: 3px solid white;
+      outline: 1px solid var(--accent);
+      border-radius: 50%;
+    }
+
+    .timeline-item h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .timeline-item .meta {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin: 3px 0 7px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+      max-width: 760px;
+    }
+
+    .education-card {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .education-card:last-child { border-bottom: 0; }
+
+    .education-card h3 {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .education-card .degree {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .education-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 6px 0 0;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .skill-group {
+      background: var(--surface);
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    .skill-group h3 {
+      font-size: 14px;
+      margin: 0 0 9px;
+    }
+
+    .skill-group p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 35px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .contact-box h2 {
+      font-size: 24px;
+      margin: 0 0 8px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    footer {
+      padding: 25px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    @media (max-width: 760px) {
+      .nav-links { gap: 13px; font-size: 11px; }
+      .about-grid { grid-template-columns: 1fr; gap: 25px; }
+      .research-grid { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .publication-top { flex-direction: column; gap: 8px; }
+      .contact-box { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 75px 0 65px; }
+      section { padding: 58px 0; }
+    }
+
+    @media (max-width: 480px) {
+      .container { width: min(100% - 30px, var(--max-width)); }
+      nav { align-items: flex-start; flex-direction: column; padding: 15px 0; gap: 10px; }
+      .nav-links { flex-wrap: wrap; }
+      h1 { letter-spacing: -1.7px; }
+      footer .container { flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">Mohammadreza Pooshani</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero" id="home">
+    <div class="container">
+      <div class="eyebrow">Academic Research Portfolio</div>
+      <h1>Mohammadreza<br>Pooshani</h1>
+      <p class="hero-subtitle">
+        AI for Systems · Reinforcement Learning · Cloud & Distributed Systems
+      </p>
+      <p class="hero-description">
+        I am a Computer Engineering graduate and research assistant working
+        on learning-based resource management in cloud and serverless systems.
+        My research focuses on applying reinforcement learning to improve
+        system performance and resource efficiency in large-scale distributed
+        environments.
+      </p>
+      <div class="actions">
+        <a class="button primary"
+           href="assets/Mohammadreza_Pooshani_CV.pdf"
+           target="_blank">Download CV ↗</a>
+        <a class="button secondary" href="#publications">View Publications</a>
+        <a class="button secondary" href="mailto:Mo.pooshani@gmail.com">Contact Me</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-heading">
+        <h2>About</h2>
+        <p>Research background and academic direction</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I hold an M.Sc. in Computer Engineering (Networks) from the
+            University of Mazandaran, where my thesis investigated the use
+            of reinforcement learning algorithms to mitigate cold starts
+            in serverless computing.
+          </p>
+          <p>
+            My work includes designing an Advantage Actor-Critic (A2C)
+            controller for Apache OpenWhisk and conducting empirical
+            performance evaluations of open-source serverless platforms
+            across Kubernetes distributions and programming-language runtimes.
+          </p>
+          <p>
+            I am interested in pursuing doctoral research on learning-based
+            scheduling, intelligent resource management, and performance
+            optimization in large-scale distributed systems.
+          </p>
+        </div>
+
+        <aside class="info-panel">
+          <h3>Research Interests</h3>
+          <ul>
+            <li>AI for Systems</li>
+            <li>Reinforcement Learning for Cloud and Distributed Systems</li>
+            <li>Intelligent Resource Management and Scheduling</li>
+            <li>Serverless Computing and FaaS</li>
+            <li>Container Orchestration</li>
+            <li>System Performance Optimization</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Research</h2>
+        <p>Selected research directions and contributions</p>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card">
+          <div class="number">01 / REINFORCEMENT LEARNING</div>
+          <h3>Learning-based Cold-Start Mitigation</h3>
+          <p>
+            Designed an A2C-based controller that dynamically adjusts
+            idle-container retention in Apache OpenWhisk without an
+            auxiliary prediction model or scheduler modification.
+          </p>
+        </article>
+
+        <article class="research-card">
+          <div class="number">02 / SERVERLESS BENCHMARKING</div>
+          <h3>Performance of Serverless Platforms</h3>
+          <p>
+            Evaluated OpenFaaS, Nuclio, and Fission on Kubernetes using
+            Python and Node.js workloads, measuring response time,
+            throughput, and data exchanged.
+          </p>
+        </article>
+
+        <article class="research-card">
+          <div class="number">03 / CLOUD INFRASTRUCTURE</div>
+          <h3>Kubernetes Distributions and Runtimes</h3>
+          <p>
+            Studied OpenFaaS across Kubeadm, K3s, MicroK8s, and K0s,
+            comparing Python, Go, and Node.js runtimes.
+          </p>
+        </article>
+      </div>
+
+      <div class="highlight">
+        <strong>Up to 33.33%</strong>
+        <span>
+          Cold-start reduction compared with default OpenWhisk in the
+          evaluated four-node CloudLab setup.
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Publications</h2>
+        <p>Journal articles and research manuscripts</p>
+      </div>
+
+      <article class="publication">
+        <div class="publication-top">
+          <div>
+            <h3>
+              An Empirical Study on the Impact of Programming Languages
+              on the Performance of Open-Source Serverless Platforms
+            </h3>
+            <p class="authors">Ataie, E., Pooshani, M., & Aqasizade, H.</p>
+            <p class="venue">International Journal of Engineering · 2025</p>
+            <a class="paper-link"
+               href="https://doi.org/10.5829/ije.2025.38.02b.16"
+               target="_blank" rel="noopener">View publication ↗</a>
+          </div>
+          <span class="status">Published</span>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="publication-top">
+          <div>
+            <h3>
+              Optimizing OpenFaaS on Kubernetes: Comparative Analysis
+              of Language Runtimes and Cluster Distributions
+            </h3>
+            <p class="authors">Ataie, E., Pooshani, M., & Aqasizade, H.</p>
+            <p class="venue">Software: Practice and Experience · 2026</p>
+            <a class="paper-link"
+               href="https://arxiv.org/abs/2604.05496"
+               target="_blank" rel="noopener">View preprint ↗</a>
+          </div>
+          <span class="status">Under Review</span>
+        </div>
+      </article>
+
+      <article class="publication">
+        <div class="publication-top">
+          <div>
+            <h3>
+              Mitigating Cold Start Problem in Serverless Computing
+              Using Reinforcement Learning Algorithms
+            </h3>
+            <p class="authors">Pooshani, M., & Ataie, E.</p>
+            <p class="venue">Cluster Computing · 2026 · Based on M.Sc. thesis</p>
+          </div>
+          <span class="status">Submitted</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Academic Experience</h2>
+        <p>Research, teaching, and academic activities</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Research Assistant – Cloud and Serverless Computing</h3>
+          <div class="meta">University of Mazandaran · June 2022 – Present</div>
+          <p>
+            Research on reinforcement learning for cold-start mitigation,
+            serverless platform benchmarking, Kubernetes environments,
+            experimental design, and manuscript preparation.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Teaching Assistant & Course Collaborator – Cloud Computing</h3>
+          <div class="meta">University of Mazandaran · 2023 – 2025</div>
+          <p>
+            Collaborated in undergraduate and graduate course offerings,
+            supporting practical sessions on Docker, Kubernetes,
+            OpenStack, and serverless computing.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Instructor – Operating Systems Laboratory</h3>
+          <div class="meta">University of Mazandaran · 2023</div>
+          <p>
+            Independently conducted laboratory sessions and was responsible
+            for teaching, assessment, and grading.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Teaching Assistant – Advanced Network Security</h3>
+          <div class="meta">University of Mazandaran · 2022 – 2023</div>
+        </div>
+
+        <div class="timeline-item">
+          <h3>Teaching Assistant – Databases</h3>
+          <div class="meta">University of Mazandaran · 2022 – 2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Education</h2>
+        <p>Academic background</p>
+      </div>
+
+      <div class="education-card">
+        <h3>University of Mazandaran</h3>
+        <div class="degree">M.Sc. in Computer Engineering – Networks · 2021–2024</div>
+        <p>
+          GPA: 17.37/20 · Thesis: Mitigating Cold Start Problem in
+          Serverless Computing Using Reinforcement Learning Algorithms
+          · Supervisor: Dr. Ehsan Ataie
+        </p>
+      </div>
+
+      <div class="education-card">
+        <h3>Islamic Azad University, Qaemshahr Branch</h3>
+        <div class="degree">B.Sc. in Computer Engineering · 2017–2020</div>
+        <p>
+          GPA: 17.55/20 · Final project: Design and implementation of
+          the Computer Science Student Association website
+        </p>
+      </div>
+
+      <div class="highlight">
+        <strong>Ranked 3rd</strong>
+        <span>
+          Among M.Sc. students in Computer Network Engineering, University
+          of Mazandaran, 2024. Also ranked 2nd among B.Sc. students in 2020.
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Technical Skills</h2>
+        <p>Tools and technologies used in research and development</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <p>Python, Bash, SQL, Node.js</p>
+        </div>
+        <div class="skill-group">
+          <h3>Machine Learning & Reinforcement Learning</h3>
+          <p>TensorFlow, PyTorch, NumPy, Pandas, Matplotlib</p>
+        </div>
+        <div class="skill-group">
+          <h3>Cloud & Serverless</h3>
+          <p>Apache OpenWhisk, OpenFaaS, Fission, Knative, Nuclio, OpenStack, CloudLab</p>
+        </div>
+        <div class="skill-group">
+          <h3>Distributed Systems & DevOps</h3>
+          <p>Kubernetes, Docker, Ansible, Git, Jenkins</p>
+        </div>
+        <div class="skill-group">
+          <h3>Operating Systems</h3>
+          <p>Linux, Ubuntu, Debian, Fedora, CentOS, Windows Client/Server, FreeBSD</p>
+        </div>
+        <div class="skill-group">
+          <h3>Monitoring & Documentation</h3>
+          <p>Prometheus, Grafana, Zabbix, LaTeX, Markdown, MS Office, LibreOffice</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2>Let's Connect</h2>
+          <p>
+            I am interested in Ph.D. opportunities and research collaborations
+            in AI for Systems, cloud computing, and distributed systems.
+          </p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="mailto:Mo.pooshani@gmail.com">
+            Email Me ↗
+          </a>
+          <a class="button secondary"
+             href="https://github.com/pooshani"
+             target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Mohammadreza Pooshani</span>
+    <span>Academic Research Portfolio</span>
+  </div>
+</footer>
+
+</body>
+</html>
