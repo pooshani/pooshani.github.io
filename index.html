@@ -14,110 +14,118 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mohammadreza Pooshani","email":mo.pooshani@gmail.com","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"University of Mazandaran"},"knowsAbout":["Reinforcement Learning","Serverless Computing","Cloud Computing","Kubernetes","Resource Management"],"sameAs":["https://github.com/pooshani","https://scholar.google.com/citations?user=oJBO4IcAAAAJ","https://orcid.org/0009-0004-7376-5394","https://www.researchgate.net/profile/Mohammadreza-Pooshani","https://www.linkedin.com/in/mo-pooshani/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Mohammadreza Pooshani","email":"mo.pooshani@gmail.com","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"University of Mazandaran"},"knowsAbout":["Reinforcement Learning","Serverless Computing","Cloud Computing","Kubernetes","Resource Management"],"sameAs":["https://github.com/pooshani","https://scholar.google.com/citations?user=oJBO4IcAAAAJ","https://orcid.org/0009-0004-7376-5394","https://www.researchgate.net/profile/Mohammadreza-Pooshani","https://www.linkedin.com/in/mo-pooshani/"]}
 </script>
 <style>
-:root{--bg:#fff;--ink:#16201c;--muted:#5d6b64;--line:#e4e9e6;--soft:#f4f8f6;--accent:#0e7a5f;--accent-d:#0b5c48;--warm:#c2571a;
+:root{--bg:#fff;--ink:#17211d;--muted:#5d6b64;--line:#e3e8e5;--soft:#f4f8f6;--accent:#0e7a5f;--accent-d:#0b5c48;--warm:#c2571a;
 --font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 var(--font);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 a:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-radius:4px}
-.wrap{width:min(860px,100% - 32px);margin:0 auto}
 .skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#fff;padding:8px 14px;z-index:30}
 .skip:focus{left:8px}
 .i{width:18px;height:18px;fill:currentColor;flex:none}
-.card{border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(16,32,28,.04),0 8px 24px -12px rgba(16,32,28,.10)}
 
-/* Profile header */
-.profile{margin-top:20px;overflow:hidden}
-.cover{height:150px;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.22) 1.2px,transparent 1.6px) 0 0/18px 18px,linear-gradient(115deg,#0a3a2f,#0e7a5f 58%,#6cc2a5)}
-.pbody{padding:0 32px 28px;position:relative}
-.avatar{width:132px;height:132px;border-radius:50%;border:5px solid #fff;margin-top:-68px;background:var(--soft);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.12)}
-.avatar b{font-size:36px;color:var(--accent)}
+.page{display:grid;grid-template-columns:320px minmax(0,1fr);min-height:100vh}
+
+/* Sidebar */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:44px 34px 32px;display:flex;flex-direction:column}
+.avatar{width:128px;height:128px;border-radius:50%;background:var(--soft);position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid var(--line);margin-bottom:22px}
+.avatar b{font-size:34px;color:var(--accent)}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.org{position:absolute;right:32px;top:18px;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--ink)}
-h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:16px 0 4px}
-.headline{font-size:17px;margin:0 0 8px;max-width:600px}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;color:var(--muted);font-size:14px;margin:0}
-.meta span{display:inline-flex;align-items:center;gap:5px}
-.open{color:#0b5c48;background:#e3f4ee;border-radius:99px;padding:2px 11px;font-weight:600;font-size:13px}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:99px;font-weight:600;font-size:14px;border:1.5px solid var(--accent);color:var(--accent);background:#fff}
-.btn:hover{background:var(--soft);text-decoration:none}
-.btn.fill{background:var(--accent);color:#fff}.btn.fill:hover{background:var(--accent-d)}
-.profiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
-.pl{display:inline-flex;align-items:center;gap:8px;padding:5px 13px 5px 6px;border:1px solid var(--line);border-radius:99px;font-size:13px;font-weight:600;color:var(--ink)}
-.pl:hover{border-color:var(--accent);text-decoration:none}
-.pi{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:10px;font-weight:700;letter-spacing:-.02em}
-.pi .i{width:14px;height:14px}
+.side h1{font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:0 0 6px}
+.role{font-size:14px;color:var(--muted);margin:0 0 14px}
+.aff{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink);line-height:1.4;margin-bottom:14px}
+.aff:hover{text-decoration:none;color:var(--accent)}
+.mail{display:flex;align-items:flex-start;gap:8px;font-size:13px;word-break:break-all;margin-bottom:22px}
+.mail .i{margin-top:3px}
+.nav{display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:18px;margin-bottom:22px}
+.nav a{color:var(--muted);font-size:14.5px;font-weight:500;padding:6px 0 6px 14px;border-left:2px solid transparent;margin-left:-2px}
+.nav a:hover{color:var(--ink);text-decoration:none}
+.nav a[aria-current="true"]{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.social a{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);color:var(--ink);display:grid;place-items:center;font-size:12px;font-weight:700;transition:.15s}
+.social a:hover{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none}
+.social .i{width:17px;height:17px}
+.cv{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;font-weight:600;font-size:14px}
+.cv:hover{background:var(--accent-d);text-decoration:none}
 
-/* Tabs */
-.tabs{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:20px}
-.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
-.tabs a{color:var(--muted);font-size:14px;font-weight:500;padding:6px 14px;border-radius:99px;white-space:nowrap}
-.tabs a:hover{background:var(--soft);text-decoration:none}
-.tabs a[aria-current="true"]{background:var(--accent);color:#fff}
-
-/* Cards */
-section.card{padding:28px 32px;margin-top:20px}
-h2{font-size:20px;letter-spacing:-.01em;margin:0 0 16px}
-h3{font-size:16px;line-height:1.4;margin:0}
-p{margin:0 0 12px}
+/* Main */
+main{padding:56px 64px 40px;max-width:900px}
+section{padding:0 0 46px;margin:0 0 46px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0;margin-bottom:0}
+h2{font-size:22px;letter-spacing:-.015em;margin:0 0 18px}
+h2::after{content:"";display:block;width:34px;height:3px;background:var(--accent);border-radius:2px;margin-top:8px}
+h3{font-size:16px;line-height:1.45;margin:0}
+p{margin:0 0 13px}
 .muted{color:var(--muted)}.small{font-size:14px}
-.lead{font-size:16px;color:#2c3a34}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chip{background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:13px;color:#2c3a34}
+.lead{font-size:17.5px;line-height:1.6}
+.openings{display:inline-flex;align-items:center;gap:8px;background:#e8f5ef;color:var(--accent-d);font-weight:600;border-radius:8px;padding:8px 14px;font-size:14.5px;margin:2px 0 18px}
+.openings i{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.openings i{animation:none}}
 
-.fig{background:var(--soft);border-radius:12px;padding:22px;margin:18px 0 6px}
+.fig{background:var(--soft);border-radius:10px;padding:22px;margin:18px 0 22px}
 .fig h3{font-size:14px;margin-bottom:2px}
-.fig .cap{font-size:13px;color:var(--muted);margin-bottom:16px}
+.fig .cap{font-size:13px;color:var(--muted);margin-bottom:14px}
 .row{display:grid;grid-template-columns:90px 1fr 130px;gap:14px;align-items:center;font-size:13px;margin-top:10px}
-.bar{height:26px;background:#dfe9e4;border-radius:6px;overflow:hidden}
-.bar i{height:100%;background:linear-gradient(90deg,var(--accent-d),var(--accent));border-radius:6px;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;color:#fff;font:700 12px var(--font);font-style:normal}
+.bar{height:26px;background:#dce8e2;border-radius:5px;overflow:hidden}
+.bar i{height:100%;background:linear-gradient(90deg,var(--accent-d),var(--accent));border-radius:5px;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;color:#fff;font:700 12px var(--font);font-style:normal}
 .row .mem{color:var(--muted);text-align:right}
 @media (prefers-reduced-motion:no-preference){.bar i{transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}.row:nth-of-type(2) .bar i{animation-delay:.12s}.row:nth-of-type(3) .bar i{animation-delay:.24s}@keyframes grow{from{transform:scaleX(0)}}}
-.work{display:grid;gap:16px;margin-top:20px}
+.work{display:grid;gap:16px}
 .work div{padding-left:14px;border-left:3px solid #cfe5db}
-.work h3{margin-bottom:3px}.work p{margin:0;color:var(--muted);font-size:14px}
+.work h3{margin-bottom:3px}.work p{margin:0;color:var(--muted);font-size:14.5px}
 
-.item{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
-.item:first-of-type{border-top:0;padding-top:0}
+/* Publications: numbered list */
+.pubs{list-style:none;margin:0;padding:0;counter-reset:p}
+.pubs li{counter-increment:p;position:relative;padding:0 0 22px 38px}
+.pubs li:last-child{padding-bottom:0}
+.pubs li::before{content:counter(p);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:6px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:700;display:grid;place-items:center}
+.pubs .au{font-size:14px;color:var(--muted);margin:3px 0 0}
+.pubs .au b{color:var(--ink)}
+.pubs .v{font-size:14px;margin:0}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;padding:1px 9px;border-radius:99px;background:#fdf1e7;color:#9a4210;margin-left:6px;vertical-align:2px}
+.tag.ok{background:#e3f4ee;color:var(--accent-d)}
+.links{font-size:13px;font-weight:600;margin-top:4px}
+
+/* Entries with logos */
+.item{display:flex;gap:16px;padding:0 0 22px}
 .item:last-child{padding-bottom:0}
 .item .body{flex:1;min-width:0}
 .item .sub{font-size:14px;color:var(--muted);margin:1px 0 6px}
-.item p{font-size:14px;margin:0 0 6px;color:#2c3a34}
-.item ul{margin:8px 0 0;padding:0;list-style:none;font-size:14px}
-.item li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;color:#2c3a34}
-.item li span{color:var(--muted);white-space:nowrap}
-.logo{position:relative;width:56px;height:56px;flex:none;border:1px solid var(--line);border-radius:10px;background:#fff;display:grid;place-items:center;overflow:hidden}
-.logo b{font-size:13px;color:var(--accent)}
+.item p{font-size:14.5px;margin:0 0 6px}
+.item ul{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px}
+.item li{display:flex;justify-content:space-between;gap:12px;padding:3px 0}
+.item li span{color:var(--muted);white-space:nowrap;font-size:13.5px}
+.logo{position:relative;width:52px;height:52px;flex:none;border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.logo b{font-size:12px;color:var(--accent)}
 .logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:5px}
-.org .logo{width:44px;height:44px}
+.aff .logo{width:36px;height:36px}.aff .logo b{font-size:10px}
 
-.pub .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-.status{font-size:12px;font-weight:600;padding:2px 10px;border-radius:99px;background:#fdf1e7;color:#9a4210;white-space:nowrap}
-.status.ok{background:#e3f4ee;color:#0b5c48}
-.pub .au b{color:var(--ink)}
-.pub .links{margin-top:6px;font-size:13px;font-weight:600}
+dl.skills{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;margin:0;font-size:14.5px}
+dl.skills dt{color:var(--muted);font-weight:600}
+dl.skills dd{margin:0}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:8px;font-weight:600;font-size:14px;border:1.5px solid var(--accent);color:var(--accent)}
+.btn:hover{background:var(--soft);text-decoration:none}
+.btn.fill{background:var(--accent);color:#fff}.btn.fill:hover{background:var(--accent-d)}
+footer{color:var(--muted);font-size:13px;padding:30px 0 0}
 
-.skills{display:grid;gap:14px}
-.skills h3{font-size:13px;color:var(--muted);font-weight:600;margin-bottom:6px}
-.cta{background:linear-gradient(115deg,#0a3a2f,#0e7a5f);color:#fff;border:0}
-.cta h2{color:#fff}.cta p{color:#d6efe6}
-.cta .btn{border-color:#fff;color:#fff;background:transparent}.cta .btn:hover{background:rgba(255,255,255,.12)}
-.cta .btn.fill{background:#fff;color:var(--accent-d)}.cta .btn.fill:hover{background:#e3f4ee}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 0 40px}
-
-@media (max-width:680px){
-  .pbody,section.card{padding-left:20px;padding-right:20px}
-  .org{position:static;margin-top:18px}
-  .cover{height:110px}.avatar{width:108px;height:108px;margin-top:-56px}
-  h1{font-size:25px}
+@media (max-width:900px){
+  .page{display:block}
+  .side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:28px 20px 18px}
+  .nav{flex-direction:row;overflow-x:auto;gap:4px;padding-top:12px;margin-bottom:16px}
+  .nav a{border-left:0;border-bottom:2px solid transparent;margin:0;padding:6px 12px;white-space:nowrap}
+  .nav a[aria-current="true"]{border-bottom-color:var(--accent)}
+  .social{margin-top:0}
+  main{padding:36px 20px 32px}
   .row{grid-template-columns:70px 1fr}.row .mem{grid-column:2;text-align:left;margin-top:-4px}
-  .pub .top,.item li{flex-direction:column;gap:2px}
+  dl.skills{grid-template-columns:1fr;gap:2px}dl.skills dd{margin-bottom:12px}
+  .item li{flex-direction:column;gap:0}
 }
 </style>
 </head>
@@ -127,159 +135,155 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 0 40px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
   <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 7V3.5L18.5 9H13z"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></symbol>
   <symbol id="cap" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3z"/><path d="M5 13.2v4L12 21l7-3.8v-4L12 17z"/></symbol>
   <symbol id="code" viewBox="0 0 24 24"><path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
 </svg>
 
-<div class="wrap">
-  <header class="card profile">
-    <div class="cover"></div>
-    <div class="pbody">
-      <a class="org" href="https://umz.ac.ir" target="_blank" rel="noopener"><span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>University of Mazandaran</a>
-      <div class="avatar"><b>MP</b><img src="assets/photo.png" alt="Portrait of Mohammadreza Pooshani" onerror="this.remove()"></div>
-      <h1>Mohammadreza Pooshani</h1>
-      <p class="headline">M.Sc. in Computer Engineering. Research on reinforcement learning for resource management in serverless and cloud systems.</p>
-      <p class="meta">
-        <span><svg class="i" aria-hidden="true"><use href="#pin"/></svg>Mazandaran, Iran</span>
-        <span class="open">Applying for Ph.D. · Fall 2027</span>
-      </p>
-      <div class="actions">
-        <a class="btn fill" href="mailto:mo.pooshani@gmail.com"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>Email</a>
+<div class="page">
+  <aside class="side">
+    <div class="avatar"><b>MP</b><img src="assets/photo.png" alt="Portrait of Mohammadreza Pooshani" onerror="this.remove()"></div>
+    <h1>Mohammadreza Pooshani</h1>
+    <p class="role">M.Sc. in Computer Engineering<br>Research Assistant</p>
+    <a class="aff" href="https://umz.ac.ir" target="_blank" rel="noopener"><span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span><span>Dept. of Computer Engineering<br>University of Mazandaran, Iran</span></a>
+    <a class="mail" href="mailto:mo.pooshani@gmail.com"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>mo.pooshani@gmail.com</a>
+
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+
+    <div class="social">
+      <a href="https://scholar.google.com/citations?user=oJBO4IcAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg class="i" aria-hidden="true"><use href="#cap"/></svg></a>
+      <a href="https://orcid.org/0009-0004-7376-5394" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID">iD</a>
+      <a href="https://www.researchgate.net/profile/Mohammadreza-Pooshani" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate">RG</a>
+      <a href="https://www.linkedin.com/in/mo-pooshani/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a href="https://github.com/pooshani" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="i" aria-hidden="true"><use href="#code"/></svg></a>
+    </div>
+    <a class="cv" href="assets/Mohammadreza_Pooshani_CV.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#doc"/></svg>Download CV</a>
+  </aside>
+
+  <main id="main">
+    <section id="about">
+      <h2>About</h2>
+      <div class="openings"><i></i>Applying for Ph.D. positions · Fall 2027</div>
+      <p class="lead">I build learning-based controllers for serverless and cloud platforms. My M.Sc. thesis used reinforcement learning to cut cold starts in Apache OpenWhisk, and I am now applying for Ph.D. positions in AI for Systems.</p>
+      <p class="muted">I completed my M.Sc. at the University of Mazandaran under Dr. Ehsan Ataie and continue as a research assistant in his lab. My work pairs controller design with careful experiments on real Kubernetes clusters (CloudLab). I took primary responsibility for much of the experimental work, manuscript preparation, journal selection, submission, and revisions across my papers.</p>
+      <p class="small muted"><b>Interests:</b> AI for Systems, RL for cloud and distributed systems, resource management and scheduling, serverless computing and FaaS, container orchestration, performance optimization.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <p>My main result is an A2C controller that tunes how long OpenWhisk keeps idle containers warm. It changes one platform parameter and needs no prediction model or scheduler modification.</p>
+      <div class="fig">
+        <h3>Cold-start reduction vs. default OpenWhisk</h3>
+        <div class="cap">Four-node Kubernetes-based CloudLab cluster, three workload intensities.</div>
+        <div role="img" aria-label="Cold-start reduction of 6.86 percent at 5 invocations per hour, 19.46 percent at 10, and 33.33 percent at 20, with memory overhead of 12.46, 10.06, and 4.10 percent.">
+          <div class="row"><span>5 inv/hour</span><div class="bar"><i style="width:20.6%">6.86%</i></div><span class="mem">+12.46% memory</span></div>
+          <div class="row"><span>10 inv/hour</span><div class="bar"><i style="width:58.4%">19.46%</i></div><span class="mem">+10.06% memory</span></div>
+          <div class="row"><span>20 inv/hour</span><div class="bar"><i style="width:100%">33.33%</i></div><span class="mem">+4.10% memory</span></div>
+        </div>
+        <p class="small muted" style="margin:16px 0 0">A sensitivity analysis over five fixed retention windows (0 to 25 minutes) showed that a 25-minute window cuts cold starts by 88% under the evaluated workload, which frames the trade-off the controller navigates.</p>
+      </div>
+      <div class="work">
+        <div><h3>Benchmarking open-source serverless platforms</h3><p>OpenFaaS, Nuclio, and Fission on Kubernetes with Python and Node.js functions under varying concurrency. Nuclio outperformed the others regardless of language.</p></div>
+        <div><h3>OpenFaaS across Kubernetes distributions and runtimes</h3><p>Four distributions (Kubeadm, K3s, MicroK8s, K0s) and three runtimes (Python, Go, Node.js). Go led in throughput and CPU usage, Kubeadm gave the lowest latency, and K3s the highest throughput.</p></div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li>
+          <h3>Mitigating Cold Start Problem in Serverless Computing Using Reinforcement Learning Algorithms<span class="tag">Submitted</span></h3>
+          <p class="au"><b>M. Pooshani</b> and E. Ataie</p>
+          <p class="v"><i>Cluster Computing</i>, 2026. Based on my M.Sc. thesis.</p>
+        </li>
+        <li>
+          <h3>Optimizing OpenFaaS on Kubernetes: Comparative Analysis of Language Runtimes and Cluster Distributions<span class="tag">Under review</span></h3>
+          <p class="au">E. Ataie, <b>M. Pooshani</b>, and H. Aqasizade</p>
+          <p class="v"><i>Software: Practice and Experience</i>, 2026.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2604.05496" target="_blank" rel="noopener">arXiv:2604.05496 ↗</a></div>
+        </li>
+        <li>
+          <h3>An Empirical Study on the Impact of Programming Languages on the Performance of Open-Source Serverless Platforms<span class="tag ok">Published</span></h3>
+          <p class="au">E. Ataie, <b>M. Pooshani</b>, and H. Aqasizade</p>
+          <p class="v"><i>International Journal of Engineering</i>, 2025.</p>
+          <div class="links"><a href="https://doi.org/10.5829/ije.2025.38.02b.16" target="_blank" rel="noopener">DOI ↗</a></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
+        <div class="body">
+          <h3>Research Assistant, Cloud and Serverless Computing</h3>
+          <div class="sub">Research Lab of Dr. Ehsan Ataie, University of Mazandaran · Jun 2022 to present</div>
+          <p>RL for cold-start mitigation, benchmarking of serverless platforms, and Kubernetes experiments on CloudLab.</p>
+        </div>
+      </div>
+      <div class="item">
+        <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
+        <div class="body">
+          <h3>Teaching</h3>
+          <div class="sub">University of Mazandaran · 2022 to 2025</div>
+          <ul>
+            <li>Teaching Assistant and Course Collaborator, Cloud Computing<span>2023 to 2025</span></li>
+            <li>Instructor, Operating Systems Laboratory<span>2023</span></li>
+            <li>Teaching Assistant, Advanced Network Security<span>2022 to 2023</span></li>
+            <li>Teaching Assistant, Databases<span>2022 to 2023</span></li>
+          </ul>
+          <p class="muted" style="margin-top:10px">Assisted in two Cloud Computing offerings, then was invited to collaborate on two further graduate offerings. Led OS lab sessions independently, with full responsibility for teaching, assessment, and grading.</p>
+        </div>
+      </div>
+      <p class="small muted" style="margin:0">Industry experience in IT management, web development, and network engineering is listed in my <a href="assets/Mohammadreza_Pooshani_CV.pdf" target="_blank" rel="noopener">CV</a>.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
+        <div class="body">
+          <h3>M.Sc. in Computer Engineering (Networks), 2021 to 2024</h3>
+          <div class="sub">University of Mazandaran</div>
+          <p>GPA 17.37/20. Ranked 3rd among M.Sc. students in Computer Network Engineering. Supervisor: Dr. Ehsan Ataie. Coursework includes Cloud Computing (20/20), Network Management Systems (19.75/20), and Deep Learning (18.75/20).</p>
+        </div>
+      </div>
+      <div class="item">
+        <span class="logo"><b>IAU</b><img src="assets/logos/iau.png" alt="" onerror="this.remove()"></span>
+        <div class="body">
+          <h3>B.Sc. in Computer Engineering, 2017 to 2020</h3>
+          <div class="sub">Islamic Azad University, Qaemshahr Branch</div>
+          <p>GPA 17.55/20. Ranked 2nd among B.Sc. students in Computer Engineering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Python, Bash, SQL, Node.js</dd>
+        <dt>ML and RL</dt><dd>TensorFlow, PyTorch, NumPy, Pandas, Matplotlib</dd>
+        <dt>Cloud and serverless</dt><dd>Apache OpenWhisk, OpenFaaS, Fission, Knative, Nuclio, OpenStack, CloudLab</dd>
+        <dt>Systems and DevOps</dt><dd>Kubernetes, Docker, Ansible, Git, Jenkins, Prometheus, Grafana, Zabbix</dd>
+      </dl>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>I am applying for Ph.D. positions and welcome conversations with researchers working on AI for Systems, cloud computing, and distributed systems. References are listed in my CV.</p>
+      <div class="btns">
+        <a class="btn fill" href="mailto:mo.pooshani@gmail.com"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>Email me</a>
         <a class="btn" href="assets/Mohammadreza_Pooshani_CV.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#doc"/></svg>Download CV</a>
       </div>
-      <div class="profiles">
-        <a class="pl" href="https://scholar.google.com/citations?user=oJBO4IcAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="pi" style="background:#4285f4"><svg class="i" aria-hidden="true"><use href="#cap"/></svg></span>Google Scholar</a>
-        <a class="pl" href="https://orcid.org/0009-0004-7376-5394" target="_blank" rel="noopener"><span class="pi" style="background:#8fb52a">iD</span>ORCID</a>
-        <a class="pl" href="https://www.researchgate.net/profile/Mohammadreza-Pooshani" target="_blank" rel="noopener"><span class="pi" style="background:#00b3a4">RG</span>ResearchGate</a>
-        <a class="pl" href="https://www.linkedin.com/in/mo-pooshani/" target="_blank" rel="noopener"><span class="pi" style="background:#0a66c2">in</span>LinkedIn</a>
-        <a class="pl" href="https://github.com/pooshani" target="_blank" rel="noopener"><span class="pi" style="background:#24292f"><svg class="i" aria-hidden="true"><use href="#code"/></svg></span>GitHub</a>
-      </div>
-    </div>
-  </header>
+      <footer>© 2026 Mohammadreza Pooshani</footer>
+    </section>
+  </main>
 </div>
-
-<nav class="tabs" aria-label="Sections"><div class="wrap">
-  <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-</div></nav>
-
-<main id="main" class="wrap">
-  <section class="card" id="about">
-    <h2>About</h2>
-    <p class="lead">I build learning-based controllers for serverless and cloud platforms. My M.Sc. thesis used reinforcement learning to cut cold starts in Apache OpenWhisk, and I am now applying for Ph.D. positions in AI for Systems.</p>
-    <p class="muted">I completed my M.Sc. at the University of Mazandaran under Dr. Ehsan Ataie and continue as a research assistant in his lab. My work pairs controller design with careful experiments on real Kubernetes clusters (CloudLab). I took primary responsibility for much of the experimental work, manuscript preparation, journal selection, submission, and revisions across my papers.</p>
-    <div class="chips"><span class="chip">AI for Systems</span><span class="chip">RL for cloud and distributed systems</span><span class="chip">Resource management and scheduling</span><span class="chip">Serverless and FaaS</span><span class="chip">Container orchestration</span><span class="chip">Performance optimization</span></div>
-  </section>
-
-  <section class="card" id="research">
-    <h2>Research</h2>
-    <p>My main result is an A2C controller that tunes how long OpenWhisk keeps idle containers warm. It changes one platform parameter and needs no prediction model or scheduler modification.</p>
-    <div class="fig">
-      <h3>Cold-start reduction vs. default OpenWhisk</h3>
-      <div class="cap">Four-node Kubernetes-based CloudLab cluster, three workload intensities.</div>
-      <div role="img" aria-label="Cold-start reduction of 6.86 percent at 5 invocations per hour, 19.46 percent at 10, and 33.33 percent at 20, with memory overhead of 12.46, 10.06, and 4.10 percent.">
-        <div class="row"><span>5 inv/hour</span><div class="bar"><i style="width:20.6%">6.86%</i></div><span class="mem">+12.46% memory</span></div>
-        <div class="row"><span>10 inv/hour</span><div class="bar"><i style="width:58.4%">19.46%</i></div><span class="mem">+10.06% memory</span></div>
-        <div class="row"><span>20 inv/hour</span><div class="bar"><i style="width:100%">33.33%</i></div><span class="mem">+4.10% memory</span></div>
-      </div>
-      <p class="small muted" style="margin:16px 0 0">A sensitivity analysis over five fixed retention windows (0 to 25 minutes) showed that a 25-minute window cuts cold starts by 88% under the evaluated workload, which frames the trade-off the controller navigates.</p>
-    </div>
-    <div class="work">
-      <div><h3>Benchmarking open-source serverless platforms</h3><p>OpenFaaS, Nuclio, and Fission on Kubernetes with Python and Node.js functions under varying concurrency. Nuclio outperformed the others regardless of language.</p></div>
-      <div><h3>OpenFaaS across Kubernetes distributions and runtimes</h3><p>Four distributions (Kubeadm, K3s, MicroK8s, K0s) and three runtimes (Python, Go, Node.js). Go led in throughput and CPU usage, Kubeadm gave the lowest latency, and K3s the highest throughput.</p></div>
-    </div>
-  </section>
-
-  <section class="card" id="publications">
-    <h2>Publications</h2>
-    <article class="item pub"><div class="body">
-      <div class="top"><h3>Mitigating Cold Start Problem in Serverless Computing Using Reinforcement Learning Algorithms</h3><span class="status">Submitted</span></div>
-      <p class="sub au"><b>Pooshani, M.</b> &amp; Ataie, E. · <i>Cluster Computing</i> · 2026 · Based on my M.Sc. thesis</p>
-    </div></article>
-    <article class="item pub"><div class="body">
-      <div class="top"><h3>Optimizing OpenFaaS on Kubernetes: Comparative Analysis of Language Runtimes and Cluster Distributions</h3><span class="status">Under review</span></div>
-      <p class="sub au">Ataie, E., <b>Pooshani, M.</b>, &amp; Aqasizade, H. · <i>Software: Practice and Experience</i> · 2026</p>
-      <div class="links"><a href="https://arxiv.org/abs/2604.05496" target="_blank" rel="noopener">arXiv:2604.05496 ↗</a></div>
-    </div></article>
-    <article class="item pub"><div class="body">
-      <div class="top"><h3>An Empirical Study on the Impact of Programming Languages on the Performance of Open-Source Serverless Platforms</h3><span class="status ok">Published</span></div>
-      <p class="sub au">Ataie, E., <b>Pooshani, M.</b>, &amp; Aqasizade, H. · <i>International Journal of Engineering</i> · 2025</p>
-      <div class="links"><a href="https://doi.org/10.5829/ije.2025.38.02b.16" target="_blank" rel="noopener">DOI ↗</a></div>
-    </div></article>
-  </section>
-
-  <section class="card" id="experience">
-    <h2>Experience</h2>
-    <div class="item">
-      <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
-      <div class="body">
-        <h3>Research Assistant, Cloud and Serverless Computing</h3>
-        <div class="sub">Research Lab of Dr. Ehsan Ataie, University of Mazandaran · Jun 2022 to present</div>
-        <p>RL for cold-start mitigation, benchmarking of serverless platforms, and Kubernetes experiments on CloudLab.</p>
-      </div>
-    </div>
-    <div class="item">
-      <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
-      <div class="body">
-        <h3>Teaching</h3>
-        <div class="sub">University of Mazandaran · 2022 to 2025</div>
-        <ul>
-          <li>Teaching Assistant and Course Collaborator, Cloud Computing<span>2023 to 2025</span></li>
-          <li>Instructor, Operating Systems Laboratory<span>2023</span></li>
-          <li>Teaching Assistant, Advanced Network Security<span>2022 to 2023</span></li>
-          <li>Teaching Assistant, Databases<span>2022 to 2023</span></li>
-        </ul>
-        <p class="muted" style="margin-top:10px">Assisted in two Cloud Computing offerings, then was invited to collaborate on two further graduate offerings. Led OS lab sessions independently, with full responsibility for teaching, assessment, and grading.</p>
-      </div>
-    </div>
-    <p class="small muted" style="margin:6px 0 0">Industry experience in IT management, web development, and network engineering is listed in my <a href="assets/Mohammadreza_Pooshani_CV.pdf" target="_blank" rel="noopener">CV</a>.</p>
-  </section>
-
-  <section class="card" id="education">
-    <h2>Education</h2>
-    <div class="item">
-      <span class="logo"><b>UMZ</b><img src="assets/logos/umz.png" alt="" onerror="this.remove()"></span>
-      <div class="body">
-        <h3>University of Mazandaran</h3>
-        <div class="sub">M.Sc. in Computer Engineering (Networks) · 2021 to 2024</div>
-        <p>GPA 17.37/20 · Ranked 3rd among M.Sc. students in Computer Network Engineering. Supervisor: Dr. Ehsan Ataie. Coursework includes Cloud Computing (20/20), Network Management Systems (19.75/20), and Deep Learning (18.75/20).</p>
-      </div>
-    </div>
-    <div class="item">
-      <span class="logo"><b>IAU</b><img src="assets/logos/iau.png" alt="" onerror="this.remove()"></span>
-      <div class="body">
-        <h3>Islamic Azad University, Qaemshahr Branch</h3>
-        <div class="sub">B.Sc. in Computer Engineering · 2017 to 2020</div>
-        <p>GPA 17.55/20 · Ranked 2nd among B.Sc. students in Computer Engineering.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="card" id="skills">
-    <h2>Technical skills</h2>
-    <div class="skills">
-      <div><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">SQL</span><span class="chip">Node.js</span></div></div>
-      <div><h3>ML and RL</h3><div class="chips"><span class="chip">TensorFlow</span><span class="chip">PyTorch</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div></div>
-      <div><h3>Cloud and serverless</h3><div class="chips"><span class="chip">Apache OpenWhisk</span><span class="chip">OpenFaaS</span><span class="chip">Fission</span><span class="chip">Knative</span><span class="chip">Nuclio</span><span class="chip">OpenStack</span><span class="chip">CloudLab</span></div></div>
-      <div><h3>Systems and DevOps</h3><div class="chips"><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Ansible</span><span class="chip">Git</span><span class="chip">Jenkins</span><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Zabbix</span></div></div>
-    </div>
-  </section>
-
-  <section class="card cta" id="contact">
-    <h2>Let's talk research</h2>
-    <p>I am applying for Ph.D. positions and welcome conversations with researchers working on AI for Systems, cloud computing, and distributed systems. References are listed in my CV.</p>
-    <div class="actions">
-      <a class="btn fill" href="mailto:mo.pooshani@gmail.com"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>mo.pooshani@gmail.com</a>
-      <a class="btn" href="assets/Mohammadreza_Pooshani_CV.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#doc"/></svg>Download CV</a>
-    </div>
-  </section>
-</main>
-
-<footer>© 2026 Mohammadreza Pooshani</footer>
 
 <script>
 (function(){
-  var links=[].slice.call(document.querySelectorAll('.tabs a')),map={};
+  var links=[].slice.call(document.querySelectorAll('.nav a')),map={};
   links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
   if(!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
